@@ -85,12 +85,16 @@ Evaluating the predictive power of network features.
 * **Key Findings:** The network exhibits small-world properties. All 7,126 users are part of one connected component. The average degree is approximately 9.9 friends, with degrees ranging from 1 to 720. The network is undirected, unweighted, and not bipartite, meaning it cannot be divided into two groups where friendships only run between the groups.
 
 ### Part B: Machine Learning Performance
-**Model Chosen:** `[e.g., Random Forest]` *(Justification: Handles non-linear relationships and class imbalance better than Logistic Regression).*
+**Model Chosen:** Logistic Regression *(Justification: Selected via 5-fold CV on positive-class F1, 0.6482 ± 0.0124 on Before-SNA training features.)*
 
 | Feature Set | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Before SNA** | 0.78 | 0.75 | 0.79 | 0.77 | 0.81 |
-| **After SNA** | **0.85** | **0.83** | **0.86** | **0.85** | **0.89** |
+| **Before SNA** (Logistic Regression) | 0.5968 | — | — | 0.6457 | 0.6325 |
+| **Before SNA** (Random Forest) | 0.5996 | — | — | 0.6328 | 0.6473 |
+| **After SNA** (Logistic Regression) | **0.6038** | — | — | **0.6493** | 0.6379 |
+| **After SNA** (Random Forest) | **0.6066** | — | — | 0.6316 | **0.6489** |
+
+> Precision and Recall are recorded in `data/twitch/ENGB/processed/section8_outputs/` (not shown in the summary table). Paired McNemar tests found no significant Before/After difference (p = 0.363 for LR, p = 0.563 for RF; 95% CI on accuracy ±2.5 points).
 
 **Key Insights:**
 * **Performance Jump:** Adding SNA features improved the F1-score by 8%, demonstrating the value of network structure.
@@ -107,4 +111,4 @@ The comprehensive project report, including detailed code explanations, step-by-
 
 ## Author
 * **Name:** `Youssef Amr | the solo dev`
-* **Group:** `Fadynaaim15, Abdulluh11235, fadymelad-12, ZeeeeCS, Abdallah-M-Rashad`
+* **Group:** `Fadynaaim15, Abdulluh11235, fadymelad-12, ZeeeeCS, Abdallah-M-Rashad, mandoghazal, ezz-eldin-emad`

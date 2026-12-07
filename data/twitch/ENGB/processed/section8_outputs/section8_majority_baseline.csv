@@ -1,0 +1,2 @@
+model,feature_set,accuracy,precision,recall,f1,roc_auc,f1_macro,tn,fp,fn,tp
+MajorityBaseline,N/A,0.5455820476858345,0.5455820476858345,1.0,0.705989110707804,,0.352994555353902,0,648,0,778

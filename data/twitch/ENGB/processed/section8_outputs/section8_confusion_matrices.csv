@@ -1,0 +1,17 @@
+model,feature_set,true_label,predicted_label,count
+LogisticRegression,Before-SNA,False,False,327
+LogisticRegression,Before-SNA,False,True,321
+LogisticRegression,Before-SNA,True,False,254
+LogisticRegression,Before-SNA,True,True,524
+LogisticRegression,After-SNA,False,False,338
+LogisticRegression,After-SNA,False,True,310
+LogisticRegression,After-SNA,True,False,255
+LogisticRegression,After-SNA,True,True,523
+RandomForest,Before-SNA,False,False,363
+RandomForest,Before-SNA,False,True,285
+RandomForest,Before-SNA,True,False,286
+RandomForest,Before-SNA,True,True,492
+RandomForest,After-SNA,False,False,384
+RandomForest,After-SNA,False,True,264
+RandomForest,After-SNA,True,False,297
+RandomForest,After-SNA,True,True,481

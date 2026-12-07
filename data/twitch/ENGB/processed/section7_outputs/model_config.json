@@ -1,0 +1,50 @@
+{
+  "design": "Before-SNA, stratified 5-fold CV, positive-class F1",
+  "source": "Reproduced from the Section 7 report; the archived notebook cross-validated on After-SNA and selected by ROC-AUC.",
+  "seed": 42,
+  "test_size": 0.2,
+  "selection_robustness": {
+    "f1_mean": "LogisticRegression",
+    "roc_auc_mean": "RandomForest",
+    "accuracy_mean": "LogisticRegression"
+  },
+  "selected_model": {
+    "family": "LogisticRegression",
+    "params": {
+      "C": 0.1,
+      "class_weight": null,
+      "max_iter": 3000,
+      "solver": "liblinear",
+      "random_state": 42
+    },
+    "cv_f1_mean": 0.6482491534237151,
+    "cv_f1_std": 0.012402756935313826,
+    "cv_roc_auc_mean": 0.6235769531589467
+  },
+  "per_family_best": {
+    "LogisticRegression": {
+      "params": {
+        "C": 0.1,
+        "class_weight": null,
+        "max_iter": 3000,
+        "solver": "liblinear",
+        "random_state": 42
+      },
+      "cv_f1_mean": 0.6482491534237151,
+      "cv_f1_std": 0.012402756935313826,
+      "cv_roc_auc_mean": 0.6235769531589467
+    },
+    "RandomForest": {
+      "params": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "class_weight": "balanced_subsample",
+        "random_state": 42
+      },
+      "cv_f1_mean": 0.6311494222630406,
+      "cv_f1_std": 0.015881780763575416,
+      "cv_roc_auc_mean": 0.6270710995791381
+    }
+  }
+}

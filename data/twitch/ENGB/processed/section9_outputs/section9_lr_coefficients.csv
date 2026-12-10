@@ -1,0 +1,10 @@
+feature,coefficient,group
+pagerank,-0.13065570993124181,Network features
+degree_centrality,0.1294259977449098,Network features
+degree,0.1294259977448801,Network features
+betweenness_centrality,-0.09676249464708539,Network features
+views,-0.08016067527024073,Node attributes
+closeness_centrality,0.06777058328971514,Network features
+partner,-0.05533505563338216,Node attributes
+days,-0.014767953291249941,Node attributes
+clustering_coefficient,-0.0063220370937629765,Network features

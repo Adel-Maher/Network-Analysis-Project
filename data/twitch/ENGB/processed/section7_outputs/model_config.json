@@ -6,7 +6,7 @@
   "selection_robustness": {
     "f1_mean": "LogisticRegression",
     "roc_auc_mean": "RandomForest",
-    "accuracy_mean": "LogisticRegression"
+    "accuracy_mean": "RandomForest"
   },
   "selected_model": {
     "family": "LogisticRegression",
@@ -19,7 +19,7 @@
     },
     "cv_f1_mean": 0.6482491534237151,
     "cv_f1_std": 0.012402756935313826,
-    "cv_roc_auc_mean": 0.6235769531589467
+    "cv_roc_auc_mean": 0.6235781946392879
   },
   "per_family_best": {
     "LogisticRegression": {
@@ -32,7 +32,7 @@
       },
       "cv_f1_mean": 0.6482491534237151,
       "cv_f1_std": 0.012402756935313826,
-      "cv_roc_auc_mean": 0.6235769531589467
+      "cv_roc_auc_mean": 0.6235781946392879
     },
     "RandomForest": {
       "params": {
@@ -42,9 +42,9 @@
         "class_weight": "balanced_subsample",
         "random_state": 42
       },
-      "cv_f1_mean": 0.6311494222630406,
-      "cv_f1_std": 0.015881780763575416,
-      "cv_roc_auc_mean": 0.6270710995791381
+      "cv_f1_mean": 0.6356144083198428,
+      "cv_f1_std": 0.0184033000129528,
+      "cv_roc_auc_mean": 0.6302722566388161
     }
   }
 }

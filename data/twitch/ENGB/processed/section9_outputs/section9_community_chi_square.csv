@@ -1,0 +1,3 @@
+scope,communities,nodes,chi_square,dof,p_value,cramers_v
+10 largest communities,10,5369,90.84,9,1.1044339126900634e-15,0.13
+all communities with >= 30 training nodes,14,5694,105.81,13,1.2335309023490183e-16,0.136
